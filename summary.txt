@@ -1,0 +1,30 @@
+
+Sales Data Visualization Summary
+
+Total Sales:
+525000
+
+Best Performing Category:
+Electronics with total sales of 201000
+
+Best Performing Month:
+2024-08 with total sales of 88500
+
+Best Performing Region:
+South
+
+Chart Interpretation:
+The line chart shows the trend of sales over time and helps identify growth patterns across months.
+The monthly bar chart makes it easy to compare total sales between months.
+The category bar chart shows which product categories contribute the most to total sales.
+The pie chart shows the percentage share of each category in total sales.
+The region bar chart compares sales performance across different regions.
+
+Chart Choices:
+Line charts are useful for time series trends because they show movement over time.
+Bar charts are useful for comparing categories, months, and regions clearly.
+Pie charts are useful for showing proportional share among categories.
+
+Formatting Notes:
+Charts include clear titles, axis labels, readable legends, and rotated date labels where needed.
+All charts are exported as PNG files in the charts folder.
